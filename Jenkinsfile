@@ -1,10 +1,11 @@
-pipeline {
+ pipeline {
     agent any
 
     stages {
+
         stage('Checkout') {
             steps {
-                echo 'Code checked out successfully'
+                checkout scm
             }
         }
 
@@ -23,10 +24,9 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh '''
-                mkdir -p deploy
-                cp index.html deploy/
-                cp style.css deploy/
-                cp script.js deploy/
+                sudo cp index.html /var/www/html/
+                sudo cp style.css /var/www/html/
+                sudo cp script.js /var/www/html/
                 '''
             }
         }
