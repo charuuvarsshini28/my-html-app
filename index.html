@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps CI/CD Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>🚀 CI/CD Pipeline Successful</h1>
+
+        <p class="subtitle">
+            Continuous Integration & Continuous Deployment
+        </p>
+
+        <div class="status">
+            <span class="green"></span>
+            Build Status : SUCCESS
+        </div>
+
+        <div class="details">
+            <p>✔ Source Code Pulled from GitHub</p>
+            <p>✔ Jenkins Pipeline Executed</p>
+            <p>✔ Build Completed</p>
+            <p>✔ Tests Passed</p>
+            <p>✔ Deployment Successful</p>
+        </div>
+
+        <button onclick="showMessage()">
+            View Deployment Status
+        </button>
+
+        <p id="message"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
