@@ -1,4 +1,4 @@
-*{
+/* *{
     margin:0;
     padding:0;
     box-sizing:border-box;
@@ -83,4 +83,94 @@ button:hover{
     font-size:18px;
     color:#00ff99;
     font-weight:bold;
+} */
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000000;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:25px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.2);
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#0d6efd;
+    color:white;
+}
+
+#content{
+    width:80%;
+    margin:auto;
+}
+
+.section{
+    display:none;
+    background:white;
+    padding:25px;
+    margin-bottom:30px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,.2);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#0d6efd;
+    color:white;
+}
+
+table th,table td{
+    border:1px solid #ddd;
+    padding:12px;
+}
+
+ol{
+    margin-left:20px;
+    line-height:35px;
+}
+
+pre{
+    background:#eee;
+    padding:20px;
+    border-radius:10px;
+    overflow:auto;
 }

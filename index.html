@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -35,6 +35,136 @@
 
         <p id="message"></p>
     </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CI/CD Pipeline Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hello 👋 Welcome to My CI/CD Pipeline</h1>
+    <p>Static Website Deployment using GitHub, Jenkins and AWS S3</p>
+</header>
+
+<div class="container">
+
+    <div class="card" onclick="showSection('tools')">
+        <h2>🛠 Tools Used</h2>
+        <p>Click to View</p>
+    </div>
+
+    <div class="card" onclick="showSection('process')">
+        <h2>⚙ Process</h2>
+        <p>Click to View</p>
+    </div>
+
+    <div class="card" onclick="showSection('pipeline')">
+        <h2>🚀 Pipeline Flow</h2>
+        <p>Click to View</p>
+    </div>
+
+</div>
+
+<div id="content">
+
+    <div id="tools" class="section">
+        <h2>Tools Used</h2>
+
+        <table>
+            <tr>
+                <th>Tool</th>
+                <th>Purpose</th>
+            </tr>
+
+            <tr>
+                <td>GitHub</td>
+                <td>Stores HTML, CSS & JS source code</td>
+            </tr>
+
+            <tr>
+                <td>Jenkins</td>
+                <td>Automates the CI/CD pipeline</td>
+            </tr>
+
+            <tr>
+                <td>AWS S3</td>
+                <td>Hosts the static website</td>
+            </tr>
+
+            <tr>
+                <td>AWS CLI</td>
+                <td>Uploads files from Jenkins to S3</td>
+            </tr>
+
+            <tr>
+                <td>Git</td>
+                <td>Version Control</td>
+            </tr>
+
+        </table>
+    </div>
+
+    <div id="process" class="section">
+
+        <h2>Deployment Process</h2>
+
+        <ol>
+            <li>Developer updates website code.</li>
+            <li>Code is pushed to GitHub.</li>
+            <li>Jenkins pulls the latest code.</li>
+            <li>Website files are validated.</li>
+            <li>Jenkins deploys files to AWS S3.</li>
+            <li>S3 hosts the updated website.</li>
+        </ol>
+
+    </div>
+
+    <div id="pipeline" class="section">
+
+        <h2>Pipeline Flow</h2>
+
+<pre>
+Developer
+    │
+    ▼
+GitHub Repository
+    │
+    ▼
+Jenkins Pipeline
+    │
+    ▼
+SCM Checkout
+    │
+    ▼
+Validate Files
+    │
+    ▼
+Deploy to AWS S3
+    │
+    ▼
+Verify Deployment
+    │
+    ▼
+S3 Static Website
+    │
+    ▼
+Website Live
+</pre>
+
+    </div>
+
 </div>
 
 <script src="script.js"></script>
