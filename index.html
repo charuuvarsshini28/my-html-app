@@ -51,6 +51,7 @@
     <title>CI/CD Pipeline Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header>
@@ -77,12 +78,30 @@
 
 </div>
 
+<!-- About Project Button -->
+<div style="text-align:center; margin-bottom:30px;">
+    <a href="about.html"
+       style="
+       background:#0d6efd;
+       color:white;
+       padding:15px 35px;
+       text-decoration:none;
+       border-radius:8px;
+       font-size:18px;
+       font-weight:bold;
+       display:inline-block;">
+       📄 About This Project
+    </a>
+</div>
+
 <div id="content">
 
     <div id="tools" class="section">
+
         <h2>Tools Used</h2>
 
         <table>
+
             <tr>
                 <th>Tool</th>
                 <th>Purpose</th>
@@ -95,25 +114,26 @@
 
             <tr>
                 <td>Jenkins</td>
-                <td>Automates the CI/CD pipeline</td>
+                <td>Automates the CI/CD Pipeline</td>
             </tr>
 
             <tr>
                 <td>AWS S3</td>
-                <td>Hosts the static website</td>
+                <td>Hosts the Static Website</td>
             </tr>
 
             <tr>
                 <td>AWS CLI</td>
-                <td>Uploads files from Jenkins to S3</td>
+                <td>Uploads website files from Jenkins to Amazon S3</td>
             </tr>
 
             <tr>
                 <td>Git</td>
-                <td>Version Control</td>
+                <td>Version Control System</td>
             </tr>
 
         </table>
+
     </div>
 
     <div id="process" class="section">
@@ -121,12 +141,13 @@
         <h2>Deployment Process</h2>
 
         <ol>
-            <li>Developer updates website code.</li>
-            <li>Code is pushed to GitHub.</li>
-            <li>Jenkins pulls the latest code.</li>
-            <li>Website files are validated.</li>
-            <li>Jenkins deploys files to AWS S3.</li>
-            <li>S3 hosts the updated website.</li>
+            <li>Developer updates the website code.</li>
+            <li>Changes are pushed to the GitHub repository.</li>
+            <li>Jenkins checks out the latest source code.</li>
+            <li>Pipeline validates the required website files.</li>
+            <li>Jenkins deploys the files to Amazon S3.</li>
+            <li>Deployment is verified.</li>
+            <li>The updated static website becomes available to users.</li>
         </ol>
 
     </div>
@@ -157,7 +178,7 @@ Deploy to AWS S3
 Verify Deployment
     │
     ▼
-S3 Static Website
+Amazon S3 Static Website
     │
     ▼
 Website Live

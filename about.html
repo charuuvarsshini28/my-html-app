@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About My CI/CD Project</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+.container{
+width:85%;
+margin:40px auto;
+}
+
+.card{
+background:white;
+padding:25px;
+margin-bottom:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+h2{
+color:#0d6efd;
+margin-bottom:15px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+}
+
+table th{
+background:#0d6efd;
+color:white;
+padding:12px;
+}
+
+table td{
+padding:12px;
+border:1px solid #ddd;
+}
+
+ul{
+margin-left:20px;
+line-height:30px;
+}
+
+.home-btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#0d6efd;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.home-btn:hover{
+background:#084298;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>About My CI/CD Pipeline Project</h1>
+
+<p>Professional Static Website Deployment using Jenkins & AWS</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Project Overview</h2>
+
+<p>
+
+This project demonstrates an automated Continuous Integration and Continuous Deployment (CI/CD) pipeline.
+
+Whenever the website source code is updated in GitHub, Jenkins automatically checks out the latest code and deploys it to an Amazon S3 bucket.
+
+The website is then instantly available through the S3 Static Website Endpoint.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Technologies Used</h2>
+
+<table>
+
+<tr>
+
+<th>Technology</th>
+
+<th>Purpose</th>
+
+</tr>
+
+<tr>
+
+<td>GitHub</td>
+
+<td>Source Code Repository</td>
+
+</tr>
+
+<tr>
+
+<td>Git</td>
+
+<td>Version Control</td>
+
+</tr>
+
+<tr>
+
+<td>Jenkins</td>
+
+<td>CI/CD Automation</td>
+
+</tr>
+
+<tr>
+
+<td>AWS CLI</td>
+
+<td>Deploy Website to S3</td>
+
+</tr>
+
+<tr>
+
+<td>Amazon S3</td>
+
+<td>Static Website Hosting</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Pipeline Stages</h2>
+
+<ul>
+
+<li>SCM Checkout</li>
+
+<li>Validate Website Files</li>
+
+<li>Deploy Files to Amazon S3</li>
+
+<li>Verify Deployment</li>
+
+<li>Website Available to End Users</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Benefits of this Pipeline</h2>
+
+<ul>
+
+<li>Fully Automated Deployment</li>
+
+<li>Faster Release Process</li>
+
+<li>No Manual Uploads to S3</li>
+
+<li>Version Controlled Source Code</li>
+
+<li>Reliable and Repeatable Deployment</li>
+
+<li>Easy Rollback using Git</li>
+
+</ul>
+
+<a href="index.html" class="home-btn">⬅ Back to Dashboard</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
