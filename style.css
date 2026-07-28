@@ -95,7 +95,9 @@ button:hover{
 }
 
 body{
-    background:#000000;
+    margin:0;
+    background:#f4f6f9;
+    overflow-x:hidden;
 }
 
 header{
@@ -112,9 +114,12 @@ header h1{
 .container{
     display:flex;
     justify-content:center;
+    align-items:center;
     gap:30px;
-    margin:40px;
     flex-wrap:wrap;
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
 }
 
 .card{
